@@ -1,0 +1,124 @@
+# identificador;nome ou codigo;fabricante;ano de criacao;descricao
+1;Skeleton;Ericsson;1892;Telefone de mesa a manivela com estrutura metalica aparente.
+2;Modelo 102;Western Electric;1927;Telefone de mesa com monofone que reune fone e microfone.
+3;Modelo 202;Western Electric;1930;Telefone de mesa com base metalica e disco rotativo.
+4;Modelo 302;Western Electric;1937;Classico telefone de disco projetado por Henry Dreyfuss.
+5;W48;Siemens;1948;Telefone de baquelite padrao da rede alema no pos-guerra.
+6;Modelo 500;Western Electric;1949;Telefone de disco mais difundido nos Estados Unidos.
+7;Ericofon;Ericsson;1954;Telefone de peca unica com disco na base, apelidado de Cobra.
+8;Princess;Western Electric;1959;Telefone compacto com disco iluminado, pensado para quartos.
+9;Modelo 1500;Western Electric;1963;Primeiro telefone de teclas Touch-Tone, com dez botoes.
+10;Trimline;Western Electric;1965;Telefone com o disco ou teclado embutido no proprio monofone.
+11;Grillo;Siemens;1965;Telefone dobravel projetado por Marco Zanuso e Richard Sapper.
+12;Modelo 2500;Western Electric;1968;Telefone de doze teclas, com asterisco e cerquilha.
+13;DynaTAC 8000X;Motorola;1983;Primeiro celular portatil comercial, apelidado de tijolao.
+14;Mobira Cityman 900;Nokia;1987;Celular analogico famoso por uma foto de Mikhail Gorbachev.
+15;MicroTAC;Motorola;1989;Celular com tampa flip que protegia o teclado numerico.
+16;Nokia 1011;Nokia;1992;Primeiro celular GSM produzido em massa.
+17;Simon Personal Communicator;IBM;1994;Considerado o primeiro smartphone, com tela sensivel ao toque.
+18;Nokia 2110;Nokia;1994;Celular que popularizou o famoso toque musical da Nokia.
+19;StarTAC;Motorola;1996;Primeiro celular dobravel em formato de concha, leve e compacto.
+20;Nokia 8110;Nokia;1996;Celular com tampa deslizante curva, famoso no filme Matrix.
+21;Nokia 9000 Communicator;Nokia;1996;Abria em teclado QWERTY e tela para e-mail, fax e internet.
+22;Siemens S10;Siemens;1997;Primeiro celular GSM com tela colorida, de quatro cores.
+23;Nokia 6110;Nokia;1997;Primeiro celular a trazer o jogo da cobrinha Snake.
+24;Nokia 5110;Nokia;1998;Celular robusto com capas frontais intercambiaveis.
+25;Motorola 9500;Motorola;1998;Telefone via satelite criado para a rede Iridium.
+26;VP-210;Kyocera;1999;Primeiro celular com camera frontal para videochamadas.
+27;Nokia 3210;Nokia;1999;Celular com antena interna e jogos, muito popular entre jovens.
+28;Nokia 7110;Nokia;1999;Primeiro celular com navegador WAP para acessar a internet.
+29;Ericsson T28;Ericsson;1999;Celular flip muito fino, com bateria de litio-polimero.
+30;Benefon Esc!;Benefon;1999;Primeiro celular com receptor GPS integrado.
+31;Nokia 3310;Nokia;2000;Famoso pela resistencia e pela bateria de longa duracao.
+32;Ericsson R380;Ericsson;2000;Primeiro aparelho vendido com o nome de smartphone.
+33;J-SH04;Sharp;2000;Primeiro celular com camera integrada vendido no Japao.
+34;Nokia 7650;Nokia;2002;Primeiro Nokia com camera e com o sistema Symbian S60.
+35;Sony Ericsson P800;Sony Ericsson;2002;Smartphone Symbian com tela de toque e teclado removivel.
+36;BlackBerry 5810;Research In Motion;2002;Primeiro BlackBerry com funcao de telefone, usada com fone.
+37;Hiptop;Danger;2002;Aparelho com tela giratoria vendido como T-Mobile Sidekick.
+38;Nokia 1100;Nokia;2003;Celular simples e barato, um dos mais vendidos da historia.
+39;N-Gage;Nokia;2003;Celular voltado para jogos, com formato de videogame portatil.
+40;Nokia 6600;Nokia;2003;Smartphone Symbian com camera VGA e grande sucesso de vendas.
+41;Sony Ericsson T610;Sony Ericsson;2003;Celular compacto com camera integrada e tela colorida.
+42;Treo 600;Handspring;2003;Smartphone com sistema Palm OS e teclado QWERTY completo.
+43;RAZR V3;Motorola;2004;Celular flip ultrafino de metal, icone de design da epoca.
+44;Nokia 7280;Nokia;2004;Celular sem teclado numerico, em formato de batom.
+45;Sony Ericsson K750i;Sony Ericsson;2005;Celular com camera de 2 megapixels e foco automatico.
+46;Sony Ericsson W800i;Sony Ericsson;2005;Primeiro celular da linha Walkman, focado em musica.
+47;ROKR E1;Motorola;2005;Primeiro celular compativel com o iTunes da Apple.
+48;BlackBerry Pearl 8100;Research In Motion;2006;BlackBerry compacto com trackball e teclado SureType.
+49;iPhone;Apple;2007;Primeiro iPhone, com tela multitoque e sem teclado fisico.
+50;Prada KE850;LG;2007;Um dos primeiros celulares com tela de toque capacitiva.
+51;Nokia N95;Nokia;2007;Smartphone deslizante com GPS, Wi-Fi e camera de 5 megapixels.
+52;HTC Dream;HTC;2008;Primeiro celular com Android, tambem chamado de T-Mobile G1.
+53;iPhone 3G;Apple;2008;Trouxe redes 3G, GPS e a loja de aplicativos App Store.
+54;BlackBerry Bold 9000;Research In Motion;2008;BlackBerry com tela de alta resolucao e suporte a 3G.
+55;Nokia 5800 XpressMusic;Nokia;2008;Smartphone com tela sensivel ao toque focado em musica.
+56;iPhone 3GS;Apple;2009;iPhone mais rapido, com gravacao de video e controle por voz.
+57;Palm Pre;Palm;2009;Smartphone deslizante que estreou o sistema webOS.
+58;BlackBerry Curve 8520;Research In Motion;2009;BlackBerry de entrada com trackpad, popular entre jovens.
+59;Milestone;Motorola;2009;Android com teclado deslizante, vendido como Droid nos EUA.
+60;Galaxy S;Samsung;2010;Primeiro smartphone da linha Galaxy S, com tela Super AMOLED.
+61;iPhone 4;Apple;2010;Introduziu a tela Retina, a camera frontal e o FaceTime.
+62;Nexus One;HTC;2010;Primeiro smartphone da linha Nexus, vendido pelo Google.
+63;Nokia N8;Nokia;2010;Smartphone Symbian com camera de 12 megapixels e flash xenonio.
+64;Xperia X10;Sony Ericsson;2010;Primeiro smartphone Android da linha Xperia.
+65;Galaxy S II;Samsung;2011;Smartphone fino e rapido, com processador de dois nucleos.
+66;Galaxy Note;Samsung;2011;Popularizou os phablets com tela de 5,3 polegadas e S Pen.
+67;iPhone 4S;Apple;2011;Primeiro iPhone com a assistente de voz Siri.
+68;Mi 1;Xiaomi;2011;Primeiro smartphone da Xiaomi, com o sistema MIUI.
+69;Atrix 4G;Motorola;2011;Tinha leitor de digitais e podia se conectar a um laptop dock.
+70;Galaxy S III;Samsung;2012;Smartphone com design inspirado na natureza e comandos de voz.
+71;Lumia 920;Nokia;2012;Smartphone Windows Phone 8 com carregamento sem fio.
+72;808 PureView;Nokia;2012;Smartphone Symbian com camera de 41 megapixels.
+73;Galaxy S4;Samsung;2013;Smartphone com tela Full HD de 5 polegadas e controle por gestos.
+74;iPhone 5s;Apple;2013;Trouxe o leitor de digitais Touch ID e processador de 64 bits.
+75;Moto G;Motorola;2013;Smartphone de baixo custo, grande sucesso de vendas no Brasil.
+76;Moto X;Motorola;2013;Smartphone personalizavel com comandos de voz sempre ativos.
+77;HTC One M7;HTC;2013;Smartphone de corpo em aluminio com alto-falantes frontais.
+78;Xperia Z;Sony;2013;Smartphone resistente a agua e a poeira, com traseira de vidro.
+79;Lumia 1020;Nokia;2013;Windows Phone com camera PureView de 41 megapixels.
+80;ZTE Open;ZTE;2013;Um dos primeiros smartphones com o sistema Firefox OS.
+81;iPhone 6;Apple;2014;iPhone com tela de 4,7 polegadas e pagamento por aproximacao.
+82;OnePlus One;OnePlus;2014;Primeiro smartphone da OnePlus, vendido inicialmente por convite.
+83;Moto E;Motorola;2014;Smartphone Android de entrada com preco muito acessivel.
+84;BlackBerry Passport;BlackBerry;2014;Smartphone com tela quadrada e teclado fisico sensivel ao toque.
+85;Fire Phone;Amazon;2014;Smartphone com efeito 3D na tela por rastreamento da cabeca.
+86;Zenfone 2;Asus;2015;Um dos primeiros smartphones com 4 GB de memoria RAM.
+87;Lumia 950;Microsoft;2015;Smartphone com Windows 10 Mobile e o recurso Continuum.
+88;Galaxy S7;Samsung;2016;Resistente a agua e com entrada para cartao de memoria.
+89;Galaxy Note 7;Samsung;2016;Recolhido no mundo todo por superaquecimento da bateria.
+90;Galaxy J7 Prime;Samsung;2016;Intermediario de corpo metalico, muito vendido no Brasil.
+91;iPhone 7;Apple;2016;Primeiro iPhone sem entrada para fone de ouvido de 3,5 mm.
+92;iPhone SE;Apple;2016;iPhone compacto de 4 polegadas com o hardware do iPhone 6s.
+93;Pixel;Google;2016;Primeiro smartphone da linha Pixel, com o Google Assistente.
+94;Moto Z;Motorola;2016;Smartphone fino compativel com os modulos magneticos Moto Mods.
+95;LG G5;LG;2016;Smartphone modular com parte inferior removivel para acessorios.
+96;Mi Mix;Xiaomi;2016;Tela quase sem bordas e corpo de ceramica.
+97;Cat S60;Caterpillar;2016;Primeiro smartphone com camera termica integrada.
+98;iPhone X;Apple;2017;iPhone sem botao de inicio e com reconhecimento facial Face ID.
+99;Nokia 3310 (2017);HMD Global;2017;Releitura moderna do classico Nokia 3310, com o jogo Snake.
+100;P20 Pro;Huawei;2018;Smartphone com tres cameras traseiras desenvolvidas com a Leica.
+101;ROG Phone;Asus;2018;Smartphone voltado para jogos, com tela de 90 Hz.
+102;Galaxy Fold;Samsung;2019;Primeiro smartphone dobravel da Samsung.
+103;iPhone 11;Apple;2019;iPhone com camera ultra-angular e modo noturno.
+104;Razr (2019);Motorola;2019;Releitura dobravel do RAZR, com tela flexivel.
+105;Xperia 1;Sony;2019;Smartphone com tela OLED 4K no formato 21:9.
+106;Redmi Note 8;Xiaomi;2019;Intermediario com camera de 48 megapixels, muito vendido.
+107;Mate X;Huawei;2019;Smartphone dobravel com a tela flexivel voltada para fora.
+108;Galaxy Z Flip;Samsung;2020;Dobravel em formato de concha, com tela de vidro flexivel.
+109;Galaxy S20 Ultra;Samsung;2020;Smartphone com camera de 108 megapixels e zoom digital de 100x.
+110;iPhone 12;Apple;2020;Primeiro iPhone com conectividade 5G e sistema MagSafe.
+111;LG Wing;LG;2020;Smartphone com tela principal giratoria que forma um T.
+112;Phone (1);Nothing;2022;Smartphone com traseira transparente e luzes de LED Glyph.
+113;iPhone 15 Pro;Apple;2023;iPhone com estrutura de titanio e conector USB-C.
+114;Galaxy A54 5G;Samsung;2023;Intermediario resistente a agua, com tela de 120 Hz.
+115;Pixel 8 Pro;Google;2023;Smartphone com recursos de inteligencia artificial e termometro.
+116;Mate 60 Pro;Huawei;2023;Smartphone com chamadas via satelite e chip Kirin 9000S.
+117;Fairphone 5;Fairphone;2023;Smartphone modular de facil reparo e materiais de origem justa.
+118;Edge 40;Motorola;2023;Smartphone fino com tela curva de 144 Hz e resistencia a agua.
+119;Galaxy S24 Ultra;Samsung;2024;Smartphone com estrutura de titanio, S Pen e Galaxy AI.
+120;iPhone 16 Pro Max;Apple;2024;iPhone com tela de 6,9 polegadas e botao Controle da Camera.
+121;Xiaomi 14 Ultra;Xiaomi;2024;Smartphone com cameras Leica e sensor principal de 1 polegada.
+122;Pixel 9 Pro;Google;2024;Smartphone com processador Tensor G4 e assistente Gemini.
+123;Galaxy S25 Ultra;Samsung;2025;Smartphone com chip Snapdragon 8 Elite e cantos arredondados.
